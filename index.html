@@ -1,0 +1,274 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Профи Консалтинг</title>
+<meta name="description" content="Премиум сайт для консультационных услуг: аудит, оптимизация, рост прибыли." />
+<style>
+:root{
+--bg:#04070d;
+--panel:#0b1220;
+--panel2:#0f1a2e;
+--text:#f5f7fb;
+--muted:#a6b1c8;
+--accent:#7aaeff;
+--accent2:#32d39a;
+--gold:#d6b46a;
+--line:rgba(255,255,255,.08);
+--shadow:0 30px 90px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+font-family:Arial, sans-serif;
+color:var(--text);
+background:
+radial-gradient(circle at top, rgba(122,174,255,.14), transparent 28%),
+radial-gradient(circle at 75% 20%, rgba(50,211,154,.08), transparent 20%),
+linear-gradient(180deg,#050913 0%,#03050a 100%);
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:24px}
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+padding:8px 0 28px;
+}
+.brand{
+display:flex;
+align-items:center;
+gap:12px;
+font-weight:800;
+letter-spacing:.4px;
+}
+.mark{
+width:14px;height:14px;border-radius:50%;
+background:linear-gradient(135deg,var(--accent),var(--accent2));
+box-shadow:0 0 0 7px rgba(122,174,255,.12);
+}
+.nav{display:flex;gap:18px;color:var(--muted);flex-wrap:wrap}
+.nav a:hover{color:var(--text)}
+.hero{
+display:grid;
+grid-template-columns:1.18fr .82fr;
+gap:22px;
+align-items:stretch;
+}
+.panel{
+background:linear-gradient(180deg,rgba(15,26,46,.95),rgba(8,14,24,.97));
+border:1px solid var(--line);
+border-radius:30px;
+box-shadow:var(--shadow);
+}
+.hero-main{padding:48px}
+.eyebrow{
+text-transform:uppercase;
+letter-spacing:.2em;
+color:var(--gold);
+font-size:.78rem;
+font-weight:800;
+}
+h1{
+font-size:clamp(2.6rem,5vw,5.3rem);
+line-height:.98;
+margin:16px 0 18px;
+max-width:11ch;
+}
+.lead{
+color:var(--muted);
+font-size:1.08rem;
+line-height:1.8;
+max-width:62ch;
+}
+.cta{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin-top:32px;
+}
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:14px 18px;
+border-radius:14px;
+font-weight:800;
+border:1px solid var(--line);
+transition:.2s ease;
+}
+.btn:hover{transform:translateY(-1px)}
+.primary{
+background:linear-gradient(135deg,var(--accent),#9accff);
+color:#07111f;
+}
+.ghost{
+background:rgba(255,255,255,.03);
+}
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:14px;
+margin-top:30px;
+}
+.stat,.card,.step,.sidebox,.formbox{
+border:1px solid var(--line);
+background:rgba(255,255,255,.03);
+border-radius:20px;
+}
+.stat{padding:18px}
+.stat b{display:block;margin-bottom:6px}
+.stat span,.muted{color:var(--muted);line-height:1.7}
+.hero-side{padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.sidebox{padding:18px}
+section{padding:16px 0}
+h2{font-size:clamp(1.6rem,2vw,2.3rem);margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:24px}
+.card b{display:block;margin-bottom:10px;font-size:1.05rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{padding:20px}
+.num{
+display:inline-flex;width:34px;height:34px;border-radius:50%;
+align-items:center;justify-content:center;
+background:var(--gold);color:#07111f;font-weight:900;margin-bottom:12px;
+}
+.cta2{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+padding:28px;
+}
+.pill{
+display:inline-flex;
+padding:10px 12px;
+border-radius:999px;
+background:rgba(255,255,255,.04);
+border:1px solid var(--line);
+margin:6px 8px 0 0;
+}
+.formbox{
+padding:20px;
+}
+input,textarea{
+width:100%;
+padding:14px 15px;
+border-radius:14px;
+border:1px solid var(--line);
+background:#091423;
+color:var(--text);
+font:inherit;
+outline:none;
+margin-top:10px;
+}
+textarea{min-height:118px;resize:vertical}
+input:focus,textarea:focus{border-color:rgba(122,174,255,.5)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.wa{background:#25d366;color:#07111f;border:none;font-weight:900}
+footer{padding:28px 0 36px;color:var(--muted);font-size:.95rem}
+@media (max-width: 920px){
+.hero,.grid,.steps,.cta2{grid-template-columns:1fr}
+.stats{grid-template-columns:1fr}
+.nav{display:none}
+.hero-main{padding:28px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><span class="mark"></span>Профи Консалтинг</div>
+<nav class="nav">
+<a href="#services">Услуги</a>
+<a href="#process">Этапы</a>
+<a href="#contact">Контакты</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="panel hero-main">
+<div class="eyebrow">Премиум консалтинг</div>
+<h1>Рост прибыли и оптимизация бизнеса</h1>
+<p class="lead">
+Помогаю находить слабые места в бизнесе, сокращать лишние расходы и выстраивать более эффективную систему.
+Основной упор — на практический результат, а не на общие слова.
+</p>
+<div class="cta">
+<a class="btn primary" href="#contact">Записаться на консультацию</a>
+<a class="btn ghost" href="#services">Посмотреть услуги</a>
+</div>
+<div class="stats">
+<div class="stat"><b>Аудит</b><span>Выявляем потери и узкие места.</span></div>
+<div class="stat"><b>Оптимизация</b><span>Убираем лишние процессы и хаос.</span></div>
+<div class="stat"><b>Рост</b><span>Повышаем прибыль и управляемость.</span></div>
+</div>
+</div>
+
+<div class="panel hero-side">
+<div>
+<div class="sidebox"><b>Стратегия</b><div class="muted">Понятный план на основе реального состояния бизнеса.</div></div>
+<div class="sidebox"><b>Практика</b><div class="muted">Рекомендации, которые можно внедрять сразу.</div></div>
+<div class="sidebox"><b>Результат</b><div class="muted">Цель — улучшение, которое видно в цифрах.</div></div>
+</div>
+<div class="sidebox">
+<b>Подходит для</b><br>
+<span class="muted">Малого и среднего бизнеса, сервисных компаний и онлайн-проектов.</span>
+</div>
+</div>
+</div>
+
+<section id="services">
+<h2>Услуги</h2>
+<div class="grid">
+<div class="card"><b>Аудит бизнеса</b><div class="muted">Анализ процессов, финансов и слабых мест.</div></div>
+<div class="card"><b>Улучшение процессов</b><div class="muted">Убираем лишние шаги и делаем работу быстрее.</div></div>
+<div class="card"><b>Стратегия прибыли</b><div class="muted">Ищем точки роста и увеличиваем маржу.</div></div>
+</div>
+</section>
+
+<section id="process">
+<h2>Как это работает</h2>
+<div class="steps">
+<div class="step"><span class="num">1</span><div class="muted">Обсуждаем ваш бизнес и цель.</div></div>
+<div class="step"><span class="num">2</span><div class="muted">Проводим анализ процессов и расходов.</div></div>
+<div class="step"><span class="num">3</span><div class="muted">Готовим практичный план действий.</div></div>
+<div class="step"><span class="num">4</span><div class="muted">Внедряем изменения и следим за результатом.</div></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="panel cta2">
+<div>
+<h2>Контакты</h2>
+<p class="muted">Можно написать через форму или сразу в WhatsApp. Я отвечу и подскажу следующий шаг.</p>
+<div class="pill">Меньше потерь</div>
+<div class="pill">Больше контроля</div>
+<div class="pill">Выше прибыль</div>
+<div class="formbox" style="margin-top:16px">
+<b>Связь напрямую</b><br>
+<div class="muted">Телефон: <a href="tel:+36206257204">+36 20 625 7204</a></div>
+<div class="muted">Email: <a href="mailto:nt.biz2017@gmail.com">nt.biz2017@gmail.com</a></div>
+</div>
+</div>
+
+<div class="formbox">
+<form action="mailto:nt.biz2017@gmail.com" method="post" enctype="text/plain">
+<input type="text" name="name" placeholder="Ваше имя" required>
+<input type="email" name="email" placeholder="Ваш email" required>
+<textarea name="message" placeholder="Кратко опишите ваш запрос..." required></textarea>
+<div class="row">
+<button class="btn primary" type="submit">Отправить</button>
+<a class="btn wa" href="https://wa.me/36206257204?text=Здравствуйте,%20хочу%20обсудить%20оптимизацию%20бизнеса." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</form>
+</div>
+</div>
+</section>
+
+<footer>© 2026 Профи Консалтинг</footer>
+</div>
+</body>
+</html>
